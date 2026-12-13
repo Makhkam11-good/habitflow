@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HabitFlow — Project Brief v2.0</title>
+<style>
+@page { size: A4; margin: 15mm 16mm 16mm 16mm;
+  @bottom-left { content: "HabitFlow · Project Brief v2.0 · Lucky Guys"; font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; } }
+:root{ --teal:#0E6B62; --teal2:#3FB8A8; --amber:#F2A33A; --ink:#15201E; --paper:#F7F5F0; --mist:#E3ECE9; --green:#237A44; --red:#C23B3B; --grey:#5C6B68; --line:#D5DEDB; }
+*{box-sizing:border-box}
+body{font-family:Inter,sans-serif;font-size:9.2pt;line-height:1.45;color:#15201E;margin:0}
+h1,h2,h3{font-family:Inter,sans-serif;margin:0}
+h2{font-size:14.5pt;font-weight:700;margin:0 0 3mm;color:#15201E}
+h2 .n{font-size:8.5pt;font-weight:700;color:#fff;background:#0E6B62;border-radius:3px;padding:.6mm 2mm;margin-right:2.5mm;position:relative;top:-2px}
+h3{font-size:10.3pt;font-weight:700;margin:4mm 0 1.5mm}
+p{margin:0 0 2mm}
+section{margin-bottom:6mm}
+.page{page-break-after:always}
+.page:last-child{page-break-after:auto}
+.muted{color:#5C6B68}.small{font-size:8pt}
+.lead{font-size:10.2pt;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.36;margin-bottom:2mm}
+th{background:#0E6B62;color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
+td{padding:1.6mm 2mm;border-bottom:1px solid #D5DEDB;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBF9}
+.page-tight td{padding:1.2mm 2mm}.page-tight th{padding:1.3mm 2mm}.page-tight section{margin-bottom:4mm}.page-tight ul{margin-top:1mm;margin-bottom:1mm}
+tr{page-break-inside:avoid}
+.tag{display:inline-block;font-size:7pt;font-weight:700;padding:.3mm 1.6mm;border-radius:10px}
+.must{background:#0E6B62;color:#fff}.should{background:#3FB8A8;color:#0B2E2A}.could{background:#F2A33A;color:#15201E}.wont{background:#D9DFDD;color:#38423F}
+.new{display:inline-block;font-size:6.6pt;font-weight:700;padding:.2mm 1.4mm;border-radius:3px;background:#F2A33A;color:#15201E;margin-left:2mm;position:relative;top:-2px;letter-spacing:.04em}
+.callout{background:#E3ECE9;border-left:3px solid #0E6B62;padding:2.5mm 3.5mm;margin:2mm 0 3mm}
+.problem{background:#FFF3DC;border-left:3px solid #F2A33A;padding:3mm 4mm;margin:2mm 0 3mm;font-size:10pt}
+ul{margin:0;padding-left:4.2mm} li{margin:0 0 .8mm}
+.two{display:flex;gap:4mm}.two>div{flex:1}
+.card{border:1px solid #D5DEDB;border-radius:6px;padding:3.5mm;background:#fff}
+.hero{background:#0E6B62;color:#fff;border-radius:10px;padding:12mm 12mm 10mm}
+.hero .kicker{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-weight:600}
+.hero h1{font-size:38pt;font-weight:800;margin:3mm 0 1mm;line-height:1}
+.hero .sub{font-size:12pt;opacity:.92}
+.meta td:first-child{color:#5C6B68;font-weight:600;width:36mm}
+.meta td{background:none !important}
+.fill{background:#FFF3DC;border-bottom:1.5px dashed #F2A33A;padding:0 1mm;font-weight:600}
+.persona{border:1px solid #D5DEDB;border-radius:8px;padding:3.5mm;background:#fff}
+.persona h3{margin:0 0 1mm}
+.quote{font-style:italic;border-left:2px solid #F2A33A;padding-left:2.5mm;margin:1.5mm 0}
+.sw{display:flex;gap:2mm;margin:1mm 0 2mm}
+.sw div{flex:1;font-size:7pt;line-height:1.25}
+.sw .chip{height:11mm;border-radius:5px;border:1px solid rgba(0,0,0,.08);margin-bottom:1mm}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <div class="hero">
+    <div class="kicker">Project Brief v2.0 · UI/UX Design · Final Project</div>
+    <h1>HabitFlow</h1>
+    <div class="sub">A trilingual mobile habit tracker that keeps people consistent with one-tap check-ins and flexible, forgiving streaks.</div>
+  </div>
+
+  <section style="margin-top:6mm">
+    <h2><span class="n">01</span>Title information</h2>
+    <table class="meta">
+      <tr><td>Project name</td><td><b>HabitFlow</b>, mobile app for iOS and Android</td></tr>
+      <tr><td>Topic</td><td>Habit formation for students and young adults in Kazakhstan: a forgiving, trilingual habit tracker</td></tr>
+      <tr><td>Team</td><td>Lucky Guys</td></tr>
+      <tr><td>Team member 1</td><td><b>Makhkambek</b> <span class="fill">[surname]</span>, UX Lead: research, JTBD, user flows, information architecture, wireframes, front-end implementation</td></tr>
+      <tr><td>Team member 2</td><td><b>Shakhruz</b> <span class="fill">[surname]</span>, UI Lead: visual direction, UI kit, high-fidelity screens, interactive prototype with Figma Variables</td></tr>
+      <tr><td>Group</td><td><span class="fill">[Group]</span></td></tr>
+      <tr><td>Version</td><td>2.0, 12 December 2026 (v1.0 was submitted for Lab 7 on 8 November 2026)</td></tr>
+      <tr><td>Design file</td><td>Figma: figma.com/design/UswduLK5bzz2XRm3AuYVAU</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>Project description</h2>
+    <p class="lead"><b>HabitFlow is a mobile app (iOS and Android) that helps people build and keep small daily habits</b>, such as studying, exercising, reading or drinking water. The core experience is a <b>3-second, one-tap daily check-in</b>, flexible schedules such as “3 times a week”, forgiving streaks with a weekly grace day, and a fully localised interface in <b>Kazakh, Russian and English</b>. Users can start without an account, and can optionally invite one accountability partner to see selected habits.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>Problem statement<span class="new">NEW IN v2.0</span></h2>
+    <div class="problem"><b>Students and young professionals in Kazakhstan</b> want to build routines like studying, exercise and sleep, <b>but they abandon habit trackers within the first weeks</b>, because popular trackers reset the streak to zero after one missed day, assume every habit is daily, put paywalls and long questionnaires before the first habit, and offer no Kazakh interface. <b>As a result, people lose motivation long before a habit becomes automatic</b>, which takes a median of 66 days (Lally et al., 2010).</div>
+    <p><b>How might we</b> make tracking a habit so fast and so forgiving that people keep doing it for the 66 days it takes to stick?</p>
+  </section>
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+  <section>
+    <h2><span class="n">04</span>Goals and objectives</h2>
+    <div class="two">
+      <div class="card">
+        <h3 style="margin-top:0;color:#0E6B62">Business goals</h3>
+        <ul>
+          <li><b>Retention:</b> users who still check in after 30 days are the core asset of a habit product.</li>
+          <li><b>Local market position:</b> the first habit tracker with a native Kazakh UI.</li>
+          <li><b>Revenue model:</b> freemium. Core tracking is free; HabitFlow Plus adds statistics, unlimited habits and themes.</li>
+          <li><b>Organic growth:</b> accountability partners and share cards bring new users without paid ads.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;color:#0E6B62">User goals</h3>
+        <ul>
+          <li>Start a habit in under a minute, without reading instructions.</li>
+          <li>Log the day in seconds, so tracking never becomes a chore.</li>
+          <li>See progress that motivates, with no guilt after one missed day.</li>
+          <li>Use the app in their own language.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Measurable success metrics</h3>
+    <table>
+      <tr><th style="width:26%">Metric</th><th style="width:15%">Target</th><th style="width:33%">How we measure it</th><th>When</th></tr>
+      <tr><td><b>Time to first habit</b></td><td>≤ 60 s</td><td>Timed task in a moderated test of the prototype</td><td>Prototype stage</td></tr>
+      <tr><td><b>Task success rate</b></td><td>≥ 90%</td><td>5 core tasks completed without help</td><td>Prototype stage</td></tr>
+      <tr><td><b>Check-in effort</b></td><td>1 tap, ≤ 3 s</td><td>Tap count in the flow; timed task</td><td>Wireframes and prototype</td></tr>
+      <tr><td><b>Perceived usability</b></td><td>SUS ≥ 75</td><td>SUS questionnaire after the test</td><td>Prototype stage</td></tr>
+      <tr><td><b>Onboarding completion</b></td><td>≥ 80%</td><td>Funnel: welcome → first habit saved</td><td>After launch</td></tr>
+      <tr><td><b>Day-30 retention</b></td><td>≥ 25%</td><td>Share of users with ≥ 1 check-in on day 30</td><td>After launch</td></tr>
+      <tr><td><b>Free → Plus conversion</b></td><td>≥ 4% in 90 days</td><td>Subscription analytics</td><td>After launch</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span>Target audience</h2>
+    <table>
+      <tr><th style="width:22%">Segment</th><th style="width:9%">Age</th><th style="width:32%">Context of use</th><th style="width:17%">Devices</th><th>Main need</th></tr>
+      <tr><td><b>A. University students</b> (primary)</td><td>17–24</td><td>On the way to university and in the dorm; check-ins in 2–5 s bursts between classes</td><td>Android majority, 360–412 px wide</td><td>Study routine, sleep, sport</td></tr>
+      <tr><td><b>B. Young professionals</b></td><td>23–35</td><td>Irregular schedule; one evening review; public transport in Almaty</td><td>iPhone or Android</td><td>Gym 3×/week, reading, languages</td></tr>
+      <tr><td><b>C. Health-focused adults</b> (secondary)</td><td>35–55</td><td>Home use; prefer Russian or Kazakh; larger text</td><td>Android, large font settings</td><td>Water, walking, reminders</td></tr>
+    </table>
+  </section>
+</div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="page">
+  <section>
+    <h3 style="margin-top:0">Personas</h3>
+    <div class="two">
+      <div class="persona">
+        <h3>Aruzhan Seitkali</h3>
+        <div class="small muted">20 · 3rd-year IT student · Almaty · Segment A · Android</div>
+        <p class="quote">“I download a tracker, keep it up for a week, miss one day and the zero streak makes me quit.”</p>
+        <p class="small"><b>Goals:</b> study 1 hour a day before exams; sleep before midnight 5 nights a week.<br>
+        <b>Pain points:</b> loses a 20-day streak over one miss; apps are English-only; too many features at first launch; reminders at the wrong time.<br>
+        <b>Scenario:</b> at 23:40 a reminder arrives, she taps “Study ✓” and sees 4/5 nights this week, still on track after missing Tuesday.</p>
+      </div>
+      <div class="persona">
+        <h3>Daniyar Abenov</h3>
+        <div class="small muted">29 · Backend developer · Astana · Segment B · iPhone</div>
+        <p class="quote">“My gym days change every week. A ‘daily’ tracker just tells me I failed four days out of seven.”</p>
+        <p class="small"><b>Goals:</b> gym 3 times a week on any days; read 20 pages a day; see monthly trends.<br>
+        <b>Pain points:</b> trackers support only daily or fixed weekdays; nagging notifications; paywall before trying; no data export.<br>
+        <b>Scenario:</b> on Sunday he opens Stats, sees 2/3 gym visits and sets a one-off reminder for Monday at 19:00.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">06</span>User roles<span class="new">NEW IN v2.0</span></h2>
+    <table>
+      <tr><th style="width:18%">Role</th><th style="width:30%">Who it is</th><th style="width:30%">What the role can do</th><th>Main screens</th></tr>
+      <tr><td><b>Guest</b></td><td>Someone who installed the app and has not created an account. Data is stored only on the device.</td><td>Complete onboarding, create up to 3 habits, check in, set reminders, switch language and theme</td><td>Onboarding, Today, Create habit, Settings</td></tr>
+      <tr><td><b>Registered user</b></td><td>A guest who signed up with email, Apple or Google. Data syncs across devices.</td><td>Everything a guest can do, plus unlimited habits, statistics, history sync, invite a partner, export data</td><td>Sign up / log in, Habits, Stats, Profile, Partner</td></tr>
+      <tr><td><b>Accountability partner</b></td><td>A registered user invited by a friend through a link. Sees only the habits shared with them.</td><td>View shared habits and this week's progress, send a cheer, leave the partnership</td><td>Invite acceptance, Partner view</td></tr>
+    </table>
+    <p class="small muted"><b>Why there is no Admin role:</b> HabitFlow has no user-generated public content to moderate, and templates and translations are shipped with the app. Content management is handled by the development team outside the app, so an admin interface is out of scope.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">07</span>Competitor analysis</h2>
+    <table>
+      <tr><th style="width:15%">Product</th><th style="width:28%">UX strengths</th><th style="width:28%">UX weaknesses</th><th>What we take / avoid</th></tr>
+      <tr><td><b>Habitica</b></td><td>RPG motivation; parties create accountability</td><td>Cluttered; three overlapping task types</td><td>Take: partner, light rewards. Avoid: overload</td></tr>
+      <tr><td><b>Streaks</b></td><td>Very fast check-in; great widgets</td><td>iOS only; icon-only grid is ambiguous</td><td>Take: 1-tap on large targets. Avoid: icons without labels</td></tr>
+      <tr><td><b>Loop</b></td><td>“3 times per week”; habit strength score; no ads</td><td>Dated look; dense charts; Android only</td><td>Take: flexible frequency. Avoid: dense charts</td></tr>
+      <tr><td><b>Fabulous</b></td><td>Warm tone; guided journeys</td><td>Long onboarding; paywall before value</td><td>Take: tone, templates. Avoid: early paywall</td></tr>
+      <tr><td><b>TickTick</b></td><td>One “Today” view; clean UI</td><td>Habits buried in the menu</td><td>Take: Today as home. Avoid: hidden core feature</td></tr>
+    </table>
+    <div class="callout small"><b>Opportunity:</b> no product combines iOS and Android, flexible schedules, forgiving streaks and a Kazakh interface in a calm, simple UI. The competitor patterns we take and avoid, and the visual direction, are summarised on the Moodboard page of the Figma file.</div>
+  </section>
+</div>
+
+<!-- ============ PAGE 4 ============ -->
+<div class="page">
+  <section>
+    <h2><span class="n">08</span>Functional requirements<span class="new">UPDATED IN v2.0</span></h2>
+    <p class="small muted">Written as system requirements. Priority follows MoSCoW. Role: G = Guest, U = Registered user, P = Accountability partner.</p>
+    <table>
+      <tr><th style="width:8%">ID</th><th style="width:56%">Requirement</th><th style="width:10%">Role</th><th>Priority</th></tr>
+      <tr><td>FR-01</td><td>The system shall let a new user choose the interface language (KZ, RU, EN) on first launch, preselecting the device language.</td><td>G</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-02</td><td>The system shall let a user create a first habit from templates in at most 4 onboarding screens, without creating an account.</td><td>G</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-03</td><td>The system shall let a user create, edit and archive a habit with name, icon, colour and schedule: every day, specific weekdays, or X times per week.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-04</td><td>The system shall show all habits due today on the Today screen and mark a habit as done with one tap, with an Undo option for 5 seconds.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-05</td><td>The system shall show daily progress as “done / total” and a progress ring, and show an “All done” state when every habit is completed.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-06</td><td>The system shall send a reminder at a user-defined time, at most once per habit per day by default.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-07</td><td>The system shall show the current streak, best streak and a monthly calendar of completed days for each habit.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-08</td><td>The system shall switch the interface language instantly from Settings, including dates and plurals.</td><td>G, U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-09</td><td>The system shall let a guest sign up or log in with email, Apple or Google and keep the habits created as a guest.</td><td>G → U</td><td><span class="tag must">MUST</span></td></tr>
+      <tr><td>FR-10</td><td>The system shall keep a streak alive after one missed day per week (grace day) and explain this to the user.</td><td>G, U</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-11</td><td>The system shall show weekly and monthly completion percentage and the best day of the week.</td><td>U</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-12</td><td>The system shall let a registered user invite one accountability partner by link and choose which habits they see.</td><td>U</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-13</td><td>The system shall show a partner the shared habits and this week's progress, and let them send a cheer.</td><td>P</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-14</td><td>The system shall offer light, dark and system themes.</td><td>G, U</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-15</td><td>The system shall let a user check in from a home-screen widget.</td><td>G, U</td><td><span class="tag should">SHOULD</span></td></tr>
+      <tr><td>FR-16</td><td>The system shall award badges at 7, 30 and 66 days and create a shareable progress image.</td><td>U</td><td><span class="tag could">COULD</span></td></tr>
+      <tr><td>FR-17</td><td>The system shall let a user add a short note to a check-in and export history as CSV.</td><td>U</td><td><span class="tag could">COULD</span></td></tr>
+    </table>
+    <p class="small muted"><b>Won't have in this version:</b> web version, AI coach, public social feed, wearable apps, in-app payment flow.</p>
+  </section>
+</div>
+
+<!-- ============ PAGE 5 ============ -->
+<div class="page">
+  <section>
+    <h2><span class="n">09</span>Non-functional requirements<span class="new">NEW IN v2.0</span></h2>
+    <table>
+      <tr><th style="width:9%">ID</th><th style="width:18%">Area</th><th>Requirement</th></tr>
+      <tr><td>NFR-01</td><td>Performance</td><td>The Today screen opens in under 1 second on a mid-range Android phone; a check-in gives visual feedback in under 100 ms.</td></tr>
+      <tr><td>NFR-02</td><td>Usability</td><td>A first-time user creates a habit in 60 seconds or less; a check-in takes one tap; SUS score of 75 or higher.</td></tr>
+      <tr><td>NFR-03</td><td>Accessibility</td><td>Meets WCAG 2.2 AA: text contrast at least 4.5:1, touch targets at least 44 × 44 pt, text scaling up to 200%, every icon has a text label or screen-reader name.</td></tr>
+      <tr><td>NFR-04</td><td>Localisation</td><td>100% of strings available in Kazakh, Russian and English, including dates, plurals and notifications; layouts tolerate 30% longer text.</td></tr>
+      <tr><td>NFR-05</td><td>Offline work</td><td>All core features work without internet; data syncs when the connection returns.</td></tr>
+      <tr><td>NFR-06</td><td>Privacy and security</td><td>Habit data is private by default; a partner sees only habits shared with them; data is sent over HTTPS; the user can delete the account and all data.</td></tr>
+      <tr><td>NFR-07</td><td>Compatibility</td><td>iOS 16+ and Android 10+; designed at 390 × 844 and adapted down to 360 px wide.</td></tr>
+      <tr><td>NFR-08</td><td>Consistency</td><td>All screens use the shared UI kit and design tokens (Figma Variables): no one-off colours or text styles.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">10</span>Scope and limitations<span class="new">NEW IN v2.0</span></h2>
+    <table>
+      <tr><th style="width:50%">In scope for the final project</th><th>Out of scope and limitations</th></tr>
+      <tr><td>
+        <ul>
+          <li>Brief, JTBD and user flows for all three roles</li>
+          <li>UI kit with tokens, components and states</li>
+          <li>High-fidelity screens for the main flows, light and dark</li>
+          <li>Interactive Figma prototype using Variables (theme, language, progress, conditional states)</li>
+          <li>Coded front-end of the Today scenario that runs in any browser</li>
+        </ul>
+      </td><td>
+        <ul>
+          <li>No backend: sign-up, sync and partner data are simulated in the prototype and code</li>
+          <li>Secondary screens (heatmap, achievements, share card, archive) stay at wireframe level</li>
+          <li>Widget and notifications are shown as mock-ups, not built</li>
+          <li>Usability test with SUS is planned after the defense; prototype metrics are targets, not results yet</li>
+          <li>Time limit: two-person team, final version delivered by 14 December 2026</li>
+        </ul>
+      </td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">11</span>Product structure</h2>
+    <p>First-run onboarding (Welcome → Language → Goals → Pick habits → Reminders) leads into four tabs: <b>Today</b>, <b>Habits</b>, <b>Stats</b> and <b>Profile</b>. v2.0 adds the screens needed for the new roles: <b>Sign up / Log in</b>, <b>Invite partner</b>, <b>Accept invite</b> and <b>Partner view</b>.</p>
+    <table>
+      <tr><th style="width:20%">Area</th><th>Screens (★ = high-fidelity for the defense)</th></tr>
+      <tr><td>Onboarding</td><td>Welcome ★ · Language ★ · Goals · Pick habits ★ · Reminders</td></tr>
+      <tr><td>Today</td><td>Today ★ · All done state ★ · Grace-day notice · Widget (mock-up)</td></tr>
+      <tr><td>Habits</td><td>Create / edit with schedule and reminder ★ · Habit detail ★ · All habits · Templates · Archive</td></tr>
+      <tr><td>Stats</td><td>Overview ★ · Year heatmap · Achievements · Share card</td></tr>
+      <tr><td>Profile</td><td>Settings ★ · Notifications · Sign up / Log in ★ · Invite partner ★ · Partner view ★ · Accept invite</td></tr>
+    </table>
+  </section>
+</div>
+
+<!-- ============ PAGE 6 ============ -->
+<div class="page page-tight">
+  <section>
+    <h2><span class="n">12</span>Visual direction</h2>
+    <p><b>Calm, warm and encouraging.</b> A teal base for focus and growth, amber for small wins, soft paper backgrounds instead of pure white. Large touch targets and clear text labels.</p>
+    <div class="sw">
+      <div><div class="chip" style="background:#0E6B62"></div><b>Flow Teal</b><br>#0E6B62 · primary</div>
+      <div><div class="chip" style="background:#3FB8A8"></div><b>Mint</b><br>#3FB8A8 · secondary</div>
+      <div><div class="chip" style="background:#F2A33A"></div><b>Sunrise Amber</b><br>#F2A33A · accent</div>
+      <div><div class="chip" style="background:#15201E"></div><b>Ink</b><br>#15201E · text</div>
+      <div><div class="chip" style="background:#F7F5F0"></div><b>Paper</b><br>#F7F5F0 · background</div>
+      <div><div class="chip" style="background:#5C6B68"></div><b>Slate</b><br>#5C6B68 · secondary text</div>
+      <div><div class="chip" style="background:#237A44"></div><b>Success</b><br>#237A44</div>
+      <div><div class="chip" style="background:#C23B3B"></div><b>Error</b><br>#C23B3B</div>
+    </div>
+    <p class="small">Typography: Inter for headings and body. Spacing on an 8 pt grid. Corner radius 16 for cards, 12 for buttons and fields, and 999 for pills and chips. Warning and info colours, shadows and the full type scale are defined in the UI kit.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">13</span>Timeline</h2>
+    <table>
+      <tr><th style="width:18%">Date</th><th style="width:22%">Stage</th><th style="width:30%">Makhkambek (UX)</th><th>Shakhruz (UI)</th></tr>
+      <tr><td>2 Nov – 8 Nov</td><td>Brief v1.0 (Lab 7)</td><td>Research, personas</td><td>Moodboard, visual direction</td></tr>
+      <tr><td>9 Nov – 11 Dec</td><td>Wireframes and course labs</td><td>Structure, wireframes</td><td>First UI kit, first screens</td></tr>
+      <tr><td>Sat 12 Dec</td><td>Brief v2.0, JTBD, UI kit</td><td>Brief v2.0, JTBD</td><td>Tokens as Variables, UI kit</td></tr>
+      <tr><td>Sun 13 Dec</td><td>Flows, screens, prototype, code</td><td>User flows, secondary screens, coded Today screen</td><td>Main screens, prototype with Variables, dark theme</td></tr>
+      <tr><td>Mon 14 Dec</td><td>Presentation and defense</td><td colspan="2">Slides, rehearsal, defense</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">14</span>Deliverables</h2>
+    <ul>
+      <li>This brief (PDF) and the Figma file with pages: Cover, Brief and JTBD, User flows, Moodboard, UI kit, Wireframes, Screens, Prototype, Code handoff</li>
+      <li>JTBD document with job stories for each role</li>
+      <li>User flow diagrams for Guest, Registered user and Accountability partner</li>
+      <li>UI kit: colours, typography, spacing and grid, icons, buttons, inputs, selection controls, cards, navigation, alerts, with states</li>
+      <li>Interactive prototype using Figma Variables, light and dark, three languages</li>
+      <li>Coded Today scenario: source code that opens in any browser, shown live at the defense</li>
+      <li>Presentation for a 10–15 minute defense with live demos</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">15</span>Use of AI tools and external resources<span class="new">NEW IN v2.0</span></h2>
+    <table>
+      <tr><th style="width:28%">Tool or resource</th><th>How it was used</th></tr>
+      <tr><td>Claude (Anthropic)</td><td>Planning the project schedule, structuring and editing the brief text, drafting job stories. All content was reviewed and edited by the team.</td></tr>
+      <tr><td>Figma, FigJam, Figma Variables</td><td>Design, user flows, UI kit and prototype</td></tr>
+      <tr><td>Claude (Anthropic) through the Figma MCP connection</td><td>Building parts of the Figma file: Variables, UI kit components, screens, the Variables prototype, the user-flow board and the slides. Reviewed and edited by the team.</td></tr>
+      <tr><td>Claude (Anthropic)</td><td>Design-to-code step: HTML, CSS and JavaScript of the Today screen, with design tokens exported from the Figma Variables. Tested and reviewed by the team.</td></tr>
+      <tr><td>Claude (Anthropic), code prepared for Figma Make</td><td>Interactive version of the key scenario (onboarding, Today with Undo and grace day, Stats, Partner, Profile) built with the same tokens as the Figma Variables. Tested and reviewed by the team.</td></tr>
+      <tr><td>Claude (Anthropic) with web search</td><td>Finding and summarising the research and platform guidelines listed in section 16. Every source was opened and checked; figures are quoted from the original pages.</td></tr>
+      <tr><td>Icons and fonts</td><td>Inter (SIL Open Font License); line icons based on Lucide (ISC License)</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2><span class="n">16</span>Research basis for design decisions<span class="new">NEW IN v2.1</span></h2>
+    <table>
+      <tr><th style="width:30%">Finding and source</th><th style="width:36%">What it says</th><th>Decision in HabitFlow</th></tr>
+      <tr><td><b>Habit formation</b><br>Lally et al. (2010), UCL</td><td>Habits took 66 days on average to become automatic (range 18 to 254). Missing one day did not noticeably affect the process.</td><td>Start with up to 3 habits; a grace day keeps the streak</td></tr>
+      <tr><td><b>Progress monitoring</b><br>Harkin et al. (2016), <i>Psychological Bulletin</i>, 138 studies</td><td>Monitoring progress raises goal attainment; the effect is larger when progress is recorded or shared with others.</td><td>One-tap check-in, progress ring, accountability partner</td></tr>
+      <tr><td><b>Implementation intentions</b><br>Gollwitzer and Sheeran (2006), 94 studies</td><td>“When and where” plans had a medium-to-large effect on reaching goals (d = 0.65).</td><td>Reminder-time step in onboarding</td></tr>
+      <tr><td><b>Emergency reserves</b><br>Sharif and Shu (2017), <i>Journal of Marketing Research</i></td><td>Goals with a small reserve were reached more often; after a miss, 55% got back on track versus 37% with a strict goal.</td><td>One grace day a week, shown separately in Stats</td></tr>
+      <tr><td><b>Streak data</b><br>Duolingo research blog</td><td>A 7-day streak made finishing a course 3.6 times more likely; allowing streak freezes raised daily activity.</td><td>Forgiving streaks instead of a reset to zero</td></tr>
+      <tr><td><b>Touch targets</b><br>WCAG 2.2 (2.5.8), Apple HIG, Google</td><td>Minimum 24×24 CSS px for AA; Apple uses 44×44 pt and Google 48×48 dp.</td><td>All targets 44 to 48 px</td></tr>
+    </table>
+    <p class="small muted">Full list of 13 sources with links and short answers for the defense: folder 09_Research, file Research_and_sources.md.</p>
+  </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0E6B62">
+  <title>HabitFlow</title>
+  <meta name="description" content="HabitFlow: track up to three habits with one tap a day, keep your streak with a grace day, and stay on track with one accountability partner. UI/UX final project, team Lucky Guys.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="device" id="device">
+    <div class="app" id="app"></div>
+    <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden>
+      <span id="snackText"></span>
+      <button type="button" class="snackbar__action" id="snackAction" hidden></button>
+    </div>
+    <nav class="tabbar" id="tabbar" aria-label="Main" hidden></nav>
+    <div class="overlay" id="overlay" hidden></div>
+  </div>
+  <noscript><p style="padding:24px;font-family:sans-serif">HabitFlow needs JavaScript to run.</p></noscript>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

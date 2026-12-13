@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HabitFlow — Jobs To Be Done</title>
+<style>
+@page { size: A4; margin: 15mm 16mm 16mm 16mm;
+  @bottom-left { content: "HabitFlow · Jobs To Be Done · Lucky Guys"; font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; } }
+:root{ --teal:#0E6B62; --teal2:#3FB8A8; --amber:#F2A33A; --ink:#15201E; --paper:#F7F5F0; --mist:#E3ECE9; --green:#237A44; --red:#C23B3B; --grey:#5C6B68; --line:#D5DEDB; }
+*{box-sizing:border-box}
+body{font-family:Inter,sans-serif;font-size:9.2pt;line-height:1.45;color:#15201E;margin:0}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;margin:0}
+h2{font-size:14.5pt;font-weight:700;margin:0 0 3mm;color:#15201E}
+h2 .n{font-size:8.5pt;font-weight:700;color:#fff;background:#0E6B62;border-radius:3px;padding:.6mm 2mm;margin-right:2.5mm;position:relative;top:-2px}
+h3{font-size:10.3pt;font-weight:700;margin:4mm 0 1.5mm}
+p{margin:0 0 2mm}
+section{margin-bottom:6mm}
+.page{page-break-after:always}
+.page:last-child{page-break-after:auto}
+.muted{color:#5C6B68}.small{font-size:8pt}
+.lead{font-size:10.2pt;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.36;margin-bottom:2mm}
+th{background:#0E6B62;color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
+td{padding:1.6mm 2mm;border-bottom:1px solid #D5DEDB;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBF9}
+tr{page-break-inside:avoid}
+.tag{display:inline-block;font-size:7pt;font-weight:700;padding:.3mm 1.6mm;border-radius:10px}
+.must{background:#0E6B62;color:#fff}.should{background:#3FB8A8;color:#0B2E2A}.could{background:#F2A33A;color:#15201E}.wont{background:#D9DFDD;color:#38423F}
+.new{display:inline-block;font-size:6.6pt;font-weight:700;padding:.2mm 1.4mm;border-radius:3px;background:#F2A33A;color:#15201E;margin-left:2mm;position:relative;top:-2px;letter-spacing:.04em}
+.callout{background:#E3ECE9;border-left:3px solid #0E6B62;padding:2.5mm 3.5mm;margin:2mm 0 3mm}
+.problem{background:#FFF3DC;border-left:3px solid #F2A33A;padding:3mm 4mm;margin:2mm 0 3mm;font-size:10pt}
+ul{margin:0;padding-left:4.2mm} li{margin:0 0 .8mm}
+.two{display:flex;gap:4mm}.two>div{flex:1}
+.card{border:1px solid #D5DEDB;border-radius:6px;padding:3.5mm;background:#fff}
+.hero{background:#0E6B62;color:#fff;border-radius:10px;padding:12mm 12mm 10mm}
+.hero .kicker{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-weight:600}
+.hero h1{font-size:38pt;font-weight:800;margin:3mm 0 1mm;line-height:1}
+.hero .sub{font-size:12pt;opacity:.92}
+.meta td:first-child{color:#5C6B68;font-weight:600;width:36mm}
+.meta td{background:none !important}
+.fill{background:#FFF3DC;border-bottom:1.5px dashed #F2A33A;padding:0 1mm;font-weight:600}
+.persona{border:1px solid #D5DEDB;border-radius:8px;padding:3.5mm;background:#fff}
+.persona h3{margin:0 0 1mm}
+.quote{font-style:italic;border-left:2px solid #F2A33A;padding-left:2.5mm;margin:1.5mm 0}
+.sw{display:flex;gap:2mm;margin:1mm 0 2mm}
+.sw div{flex:1;font-size:7pt;line-height:1.25}
+.sw .chip{height:11mm;border-radius:5px;border:1px solid rgba(0,0,0,.08);margin-bottom:1mm}
+</style>
+<style>
+.job{border:1px solid #D5DEDB;border-radius:6px;padding:3mm 3.5mm;margin-bottom:3mm;page-break-inside:avoid}
+.job .id{font-size:7.5pt;font-weight:700;color:#0E6B62;letter-spacing:.06em}
+.job .story{font-size:9.8pt;margin:1mm 0 1.5mm}
+.job .story b{color:#0E6B62}
+.job table{margin:0}
+.job td{font-size:7.9pt;padding:1.2mm 2mm}
+.job td:first-child{width:22%;color:#5C6B68;font-weight:600}
+.role{font-size:12pt;font-weight:700;margin:4mm 0 2mm;color:#15201E}
+.role span{font-size:8pt;font-weight:600;color:#5C6B68;margin-left:2mm}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="hero" style="padding:9mm 12mm 8mm">
+    <div class="kicker">Stage 2 · Jobs To Be Done · Final Project</div>
+    <h1 style="font-size:30pt">HabitFlow JTBD</h1>
+    <div class="sub">What people “hire” a habit tracker to do, written as job stories for each user role.</div>
+  </div>
+
+  <section style="margin-top:5mm">
+    <h2><span class="n">01</span>Main job</h2>
+    <div class="problem"><b>When</b> I decide to change something in my routine, <b>I want to</b> turn the new behaviour into something I do automatically, <b>so I can</b> become the person I want to be without relying on willpower every day.</div>
+    <p class="small muted">Format: When [situation], I want to [motivation], so I can [expected outcome]. Job stories describe the situation and the goal, not a persona, so one story can apply to several segments. Sources: persona research and interviews from Brief v1.0, competitor reviews, and Lally et al. (2010).</p>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>Job map: the steps of the main job</h2>
+    <table>
+      <tr><th style="width:16%">Step</th><th style="width:34%">What the user is trying to do</th><th style="width:28%">Where it goes wrong today</th><th>How HabitFlow helps</th></tr>
+      <tr><td><b>1. Decide</b></td><td>Pick a habit that is realistic</td><td>Blank screen, too many options</td><td>Goal questions and 1–3 templates</td></tr>
+      <tr><td><b>2. Set up</b></td><td>Fit the habit into a real week</td><td>Only “every day” schedules</td><td>Daily, weekdays or X times per week</td></tr>
+      <tr><td><b>3. Remember</b></td><td>Be reminded at the right moment</td><td>Nagging or badly timed notifications</td><td>One reminder at a time the user picks</td></tr>
+      <tr><td><b>4. Do and log</b></td><td>Record the action instantly</td><td>Logging takes several taps</td><td>One-tap check-in with Undo</td></tr>
+      <tr><td><b>5. Recover</b></td><td>Stay motivated after a miss</td><td>Streak resets to zero</td><td>Grace day keeps the streak</td></tr>
+      <tr><td><b>6. Reflect</b></td><td>See whether it is working</td><td>Dense or paywalled charts</td><td>Simple weekly and monthly %</td></tr>
+      <tr><td><b>7. Stay accountable</b></td><td>Get support from someone</td><td>Public feeds feel like pressure</td><td>One private partner, selected habits</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>Functional, emotional and social jobs</h2>
+    <table>
+      <tr><th style="width:18%">Type</th><th>Job</th></tr>
+      <tr><td><b>Functional</b></td><td>Track whether I did the habit today and this week, with as little effort as possible.</td></tr>
+      <tr><td><b>Emotional</b></td><td>Feel in control and proud of small progress, and not feel guilty after one bad day.</td></tr>
+      <tr><td><b>Social</b></td><td>Be seen as someone who keeps their word, by one close friend, without showing off publicly.</td></tr>
+    </table>
+  </section>
+</div>
+
+<div class="page">
+  <h2><span class="n">04</span>Job stories by role</h2>
+
+  <div class="role">Guest<span>new user, no account yet</span></div>
+
+  <div class="job"><div class="id">JS-01 · FIRST HABIT</div>
+    <div class="story"><b>When</b> I install a habit app after deciding to change my routine, <b>I want to</b> start tracking one habit right away, <b>so I can</b> act on my motivation before it fades.</div>
+    <table><tr><td>Pain today</td><td>Long questionnaires, sign-up walls and paywalls before the first habit (Fabulous).</td></tr>
+    <tr><td>Solution</td><td>4-screen onboarding with templates, no account needed.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-01, FR-02 · time to first habit ≤ 60 s</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-02 · OWN LANGUAGE</div>
+    <div class="story"><b>When</b> I open a new app and it speaks to me in a language I don't think in, <b>I want to</b> switch everything to Kazakh or Russian, <b>so I can</b> use it without effort and feel it was made for me.</div>
+    <table><tr><td>Pain today</td><td>No popular tracker has a Kazakh interface.</td></tr>
+    <tr><td>Solution</td><td>Language choice on first launch and in Settings, applied instantly.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-01, FR-08, NFR-04 · 100% of strings localised</td></tr></table></div>
+
+  <div class="role">Registered user<span>tracks habits every day</span></div>
+
+  <div class="job"><div class="id">JS-03 · QUICK CHECK-IN</div>
+    <div class="story"><b>When</b> I have just finished a habit and only have a few seconds between classes, <b>I want to</b> log it in one tap, <b>so I can</b> keep my record accurate without tracking becoming a chore.</div>
+    <table><tr><td>Pain today</td><td>Several taps per log; easy to forget and lose the day.</td></tr>
+    <tr><td>Solution</td><td>Today screen with one-tap check-in, progress counter and Undo for 5 seconds.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-04, FR-05, FR-15 · 1 tap, ≤ 3 s</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-04 · REAL SCHEDULE</div>
+    <div class="story"><b>When</b> my week is irregular and I can only go to the gym on different days, <b>I want to</b> set a habit as “3 times a week”, <b>so I can</b> see progress that matches my real life instead of daily failures.</div>
+    <table><tr><td>Pain today</td><td>Most trackers support only daily or fixed weekdays.</td></tr>
+    <tr><td>Solution</td><td>Flexible frequency with a weekly counter “2 / 3”.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-03 · task success ≥ 90%</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-05 · AFTER A MISS</div>
+    <div class="story"><b>When</b> I miss a day because of exams or illness, <b>I want to</b> keep the progress I have built, <b>so I can</b> return the next day instead of giving up.</div>
+    <table><tr><td>Pain today</td><td>The streak resets to zero and feels like failure.</td></tr>
+    <tr><td>Solution</td><td>One grace day per week with a friendly message explaining it.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-10 · Day-30 retention ≥ 25%</td></tr></table></div>
+</div>
+
+<div class="page">
+  <div class="job"><div class="id">JS-06 · RIGHT REMINDER</div>
+    <div class="story"><b>When</b> evening comes and I am busy with other things, <b>I want to</b> get one reminder at the time I chose, <b>so I can</b> remember the habit without being annoyed into muting the app.</div>
+    <table><tr><td>Pain today</td><td>Nagging, badly timed notifications.</td></tr>
+    <tr><td>Solution</td><td>One reminder per habit per day, at a user-defined time.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-06</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-07 · IS IT WORKING</div>
+    <div class="story"><b>When</b> I review my week on Sunday evening, <b>I want to</b> see at a glance how consistent I was, <b>so I can</b> adjust my plan for next week.</div>
+    <table><tr><td>Pain today</td><td>Dense charts without explanation, or statistics behind a paywall.</td></tr>
+    <tr><td>Solution</td><td>Stats overview with weekly and monthly % and the best day of the week.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-07, FR-11</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-08 · KEEP MY HABITS SAFE</div>
+    <div class="story"><b>When</b> I have tracked as a guest for a few days and start to care about my progress, <b>I want to</b> create an account without losing what I have, <b>so I can</b> keep my history if I change phones.</div>
+    <table><tr><td>Pain today</td><td>Data locked to one device, or lost on sign-up.</td></tr>
+    <tr><td>Solution</td><td>Sign up with email, Apple or Google; guest habits carry over.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-09, NFR-05</td></tr></table></div>
+
+  <div class="job"><div class="id">JS-09 · ASK FOR SUPPORT</div>
+    <div class="story"><b>When</b> I know I keep promises better when someone is watching, <b>I want to</b> share a few habits with one friend, <b>so I can</b> stay accountable without posting publicly.</div>
+    <table><tr><td>Pain today</td><td>Social features are public feeds or game parties (Habitica).</td></tr>
+    <tr><td>Solution</td><td>Invite one partner by link and choose which habits they see.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-12, NFR-06</td></tr></table></div>
+
+  <div class="role">Accountability partner<span>invited friend</span></div>
+
+  <div class="job"><div class="id">JS-10 · SUPPORT A FRIEND</div>
+    <div class="story"><b>When</b> a friend invites me to follow their habits, <b>I want to</b> see how their week is going and cheer them on in one tap, <b>so I can</b> support them without it taking my time.</div>
+    <table><tr><td>Pain today</td><td>Support happens in chats and is easy to forget.</td></tr>
+    <tr><td>Solution</td><td>Partner view with shared habits, weekly progress and a Cheer button.</td></tr>
+    <tr><td>Requirements · metric</td><td>FR-13</td></tr></table></div>
+
+  <section style="margin-top:4mm;page-break-inside:avoid">
+    <h2><span class="n">05</span>From jobs to design decisions</h2>
+    <table>
+      <tr><th style="width:26%">Decision</th><th style="width:14%">Comes from</th><th style="width:30%">Evidence</th><th>Where it appears</th></tr>
+      <tr><td>No account before the first habit</td><td>JS-01, JS-08</td><td>WCAG 2.2 (3.3.8): sign-in without a password; Loop works with no account</td><td>Guest flow, Sign up screen</td></tr>
+      <tr><td>Today is the home tab</td><td>JS-03</td><td>Harkin et al. 2016: recording progress raises goal attainment</td><td>Today screen, prototype, coded scenario</td></tr>
+      <tr><td>Flexible frequency</td><td>JS-04</td><td>Loop Habit Tracker: “3 times per week” schedules</td><td>Create habit, schedule picker</td></tr>
+      <tr><td>Grace day instead of a hard reset</td><td>JS-05</td><td>Lally et al. 2010: one miss did not affect habit formation; Sharif and Shu 2017: 55% vs 37% recovery</td><td>Grace-day notice, habit detail</td></tr>
+      <tr><td>Language as a Variable mode</td><td>JS-02</td><td>Brief: no competitor offers a Kazakh interface</td><td>Prototype: lang modes KZ / RU / EN</td></tr>
+      <tr><td>One private partner</td><td>JS-09, JS-10</td><td>Harkin et al. 2016: effect is larger when progress is shared</td><td>Partner flow</td></tr>
+      <tr><td>Reminder time chosen in onboarding</td><td>JS-06</td><td>Gollwitzer and Sheeran 2006: “when and where” plans, d = 0.65</td><td>Onboarding step 3, interactive code scenario</td></tr>
+    </table>
+    <p class="small muted">Sources with links: 09_Research/Research_and_sources.md.</p>
+  </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HabitFlow · Key scenario</title>
+  <meta name="description" content="HabitFlow interactive prototype: onboarding, one-tap check-in with undo, grace day, stats, accountability partner, settings. UI/UX final project, team Lucky Guys.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="device" id="device">
+    <div class="screen" id="screen" tabindex="-1"></div>
+    <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden>
+      <span id="snackText"></span>
+      <button type="button" class="snackbar__action" id="undoBtn"></button>
+    </div>
+    <div class="scrim" id="scrim" hidden></div>
+    <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden></div>
+    <nav class="tabbar" id="tabbar" aria-label="Main" hidden></nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+%% HabitFlow user flows. FigJam board: https://www.figma.com/board/IHK9BnxkFD8tDbFA6SPKlX
+flowchart TD
+  subgraph guestFlow ["Guest: first launch to first check-in"]
+    gStart(["Open app"]) --> gWelcome["Welcome"]
+    gWelcome --> gLang["Choose language KZ RU EN"]
+    gLang --> gPick["Pick 1 to 3 habits"]
+    gPick --> gToday["Today screen"]
+    gToday --> gTap["Tap habit card"]
+    gTap --> gDone["Habit marked done, Undo shown 5 s"]
+    gDone --> gStreak{"Streak reached 3 days?"}
+    gStreak -->|"No"| gToday
+    gStreak -->|"Yes"| gPrompt["Prompt: save your progress"]
+    gPrompt --> gSignup["Sign up with email code"]
+    gPrompt -.->|"Later"| gToday
+  end
+  subgraph regFlow ["Registered user: daily check-in"]
+    rStart(["Reminder or open app"]) --> rToday["Today screen"]
+    rToday --> rTap["Tap habit card"]
+    rTap --> rMistake{"Tapped by mistake?"}
+    rMistake -->|"Yes"| rUndo["Undo on snackbar"]
+    rUndo --> rToday
+    rMistake -->|"No"| rAll{"All habits done?"}
+    rAll -->|"No"| rToday
+    rAll -->|"Yes"| rCelebrate["All done banner, ring turns amber"]
+    rToday --> rMissed{"Missed yesterday?"}
+    rMissed -->|"Grace day left"| rGrace["Grace day used, streak kept"]
+    rMissed -->|"No grace day"| rReset["Streak resets, history kept"]
+    rToday --> rDetail["Habit detail: streak, day X of 66, calendar"]
+    rToday --> rCreate["Create habit: name, icon, X times a week"]
+    rCreate --> rSave["Save"]
+    rSave --> rToday
+    rToday --> rStats["Stats: week, month, all time"]
+  end
+  subgraph partnerFlow ["Accountability partner"]
+    pInvite(["User opens Invite partner"]) --> pShare["Choose habits to share"]
+    pShare --> pSend["Send invite link"]
+    pSend --> pOpen["Partner opens link"]
+    pOpen --> pAccount{"Has HabitFlow account?"}
+    pAccount -->|"No"| pSign["Sign up"]
+    pAccount -->|"Yes"| pView["Partner view: shared habits, read only"]
+    pSign --> pView
+    pView --> pCheer["Send a cheer"]
+    pCheer --> pNotify["User gets cheer notification"]
+  end
+  gSignup --> rStart
