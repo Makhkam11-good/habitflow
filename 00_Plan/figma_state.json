@@ -140,7 +140,8 @@
     "13.12 RU/KZ rows as mode clones",
     "13.12 13 mobile state screens",
     "13.12 desktop page 82:3327 sidebar set 82:3553, D1-D6",
-    "13.12 prototype 30 frames, 120 reactions, 5 flows"
+    "13.12 prototype 30 frames, 120 reactions, 5 flows",
+    "13.12 slides updated: 15 slides, new slide 9 States and desktop 115:704"
   ],
   "screens": {
     "page": "2:7",
@@ -178,6 +179,7 @@
     "14:29",
     "14:35",
     "14:41",
+    "115:704",
     "14:47",
     "14:53",
     "14:59",
