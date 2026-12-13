@@ -5,42 +5,42 @@
 <title>HabitFlow — Jobs To Be Done</title>
 <style>
 @page { size: A4; margin: 15mm 16mm 16mm 16mm;
-  @bottom-left { content: "HabitFlow · Jobs To Be Done · Lucky Guys"; font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; }
-  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: Inter, sans-serif; font-size: 7.5pt; color: #5C6B68; } }
-:root{ --teal:#0E6B62; --teal2:#3FB8A8; --amber:#F2A33A; --ink:#15201E; --paper:#F7F5F0; --mist:#E3ECE9; --green:#237A44; --red:#C23B3B; --grey:#5C6B68; --line:#D5DEDB; }
+  @bottom-left { content: "HabitFlow · Jobs To Be Done · Lucky Guys"; font-family: Inter, sans-serif; font-size: 7.5pt; color: #62685F; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: Inter, sans-serif; font-size: 7.5pt; color: #62685F; } }
+:root{ --forest:#3A6E0F; --lime:#8BC83F; --amber:#F2A33A; --ink:#141714; --paper:#F2F3F0; --mist:#E4F5C8; --green:#237A44; --red:#C23B3B; --grey:#62685F; --line:#E1E4DD; }
 *{box-sizing:border-box}
-body{font-family:Inter,sans-serif;font-size:9.2pt;line-height:1.45;color:#15201E;margin:0}
+body{font-family:Inter,sans-serif;font-size:9.2pt;line-height:1.45;color:#141714;margin:0}
 h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;margin:0}
-h2{font-size:14.5pt;font-weight:700;margin:0 0 3mm;color:#15201E}
-h2 .n{font-size:8.5pt;font-weight:700;color:#fff;background:#0E6B62;border-radius:3px;padding:.6mm 2mm;margin-right:2.5mm;position:relative;top:-2px}
+h2{font-size:14.5pt;font-weight:700;margin:0 0 3mm;color:#141714}
+h2 .n{font-size:8.5pt;font-weight:700;color:#fff;background:#3A6E0F;border-radius:3px;padding:.6mm 2mm;margin-right:2.5mm;position:relative;top:-2px}
 h3{font-size:10.3pt;font-weight:700;margin:4mm 0 1.5mm}
 p{margin:0 0 2mm}
 section{margin-bottom:6mm}
 .page{page-break-after:always}
 .page:last-child{page-break-after:auto}
-.muted{color:#5C6B68}.small{font-size:8pt}
+.muted{color:#62685F}.small{font-size:8pt}
 .lead{font-size:10.2pt;line-height:1.5}
 table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.36;margin-bottom:2mm}
-th{background:#0E6B62;color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
-td{padding:1.6mm 2mm;border-bottom:1px solid #D5DEDB;vertical-align:top}
+th{background:#3A6E0F;color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
+td{padding:1.6mm 2mm;border-bottom:1px solid #E1E4DD;vertical-align:top}
 tr:nth-child(even) td{background:#FAFBF9}
 tr{page-break-inside:avoid}
 .tag{display:inline-block;font-size:7pt;font-weight:700;padding:.3mm 1.6mm;border-radius:10px}
-.must{background:#0E6B62;color:#fff}.should{background:#3FB8A8;color:#0B2E2A}.could{background:#F2A33A;color:#15201E}.wont{background:#D9DFDD;color:#38423F}
-.new{display:inline-block;font-size:6.6pt;font-weight:700;padding:.2mm 1.4mm;border-radius:3px;background:#F2A33A;color:#15201E;margin-left:2mm;position:relative;top:-2px;letter-spacing:.04em}
-.callout{background:#E3ECE9;border-left:3px solid #0E6B62;padding:2.5mm 3.5mm;margin:2mm 0 3mm}
+.must{background:#3A6E0F;color:#fff}.should{background:#8BC83F;color:#141714}.could{background:#F2A33A;color:#141714}.wont{background:#D9DFDD;color:#38423F}
+.new{display:inline-block;font-size:6.6pt;font-weight:700;padding:.2mm 1.4mm;border-radius:3px;background:#F2A33A;color:#141714;margin-left:2mm;position:relative;top:-2px;letter-spacing:.04em}
+.callout{background:#E4F5C8;border-left:3px solid #3A6E0F;padding:2.5mm 3.5mm;margin:2mm 0 3mm}
 .problem{background:#FFF3DC;border-left:3px solid #F2A33A;padding:3mm 4mm;margin:2mm 0 3mm;font-size:10pt}
 ul{margin:0;padding-left:4.2mm} li{margin:0 0 .8mm}
 .two{display:flex;gap:4mm}.two>div{flex:1}
-.card{border:1px solid #D5DEDB;border-radius:6px;padding:3.5mm;background:#fff}
-.hero{background:#0E6B62;color:#fff;border-radius:10px;padding:12mm 12mm 10mm}
+.card{border:1px solid #E1E4DD;border-radius:6px;padding:3.5mm;background:#fff}
+.hero{background:#3A6E0F;color:#fff;border-radius:10px;padding:12mm 12mm 10mm}
 .hero .kicker{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-weight:600}
 .hero h1{font-size:38pt;font-weight:800;margin:3mm 0 1mm;line-height:1}
 .hero .sub{font-size:12pt;opacity:.92}
-.meta td:first-child{color:#5C6B68;font-weight:600;width:36mm}
+.meta td:first-child{color:#62685F;font-weight:600;width:36mm}
 .meta td{background:none !important}
 .fill{background:#FFF3DC;border-bottom:1.5px dashed #F2A33A;padding:0 1mm;font-weight:600}
-.persona{border:1px solid #D5DEDB;border-radius:8px;padding:3.5mm;background:#fff}
+.persona{border:1px solid #E1E4DD;border-radius:8px;padding:3.5mm;background:#fff}
 .persona h3{margin:0 0 1mm}
 .quote{font-style:italic;border-left:2px solid #F2A33A;padding-left:2.5mm;margin:1.5mm 0}
 .sw{display:flex;gap:2mm;margin:1mm 0 2mm}
@@ -48,15 +48,15 @@ ul{margin:0;padding-left:4.2mm} li{margin:0 0 .8mm}
 .sw .chip{height:11mm;border-radius:5px;border:1px solid rgba(0,0,0,.08);margin-bottom:1mm}
 </style>
 <style>
-.job{border:1px solid #D5DEDB;border-radius:6px;padding:3mm 3.5mm;margin-bottom:3mm;page-break-inside:avoid}
-.job .id{font-size:7.5pt;font-weight:700;color:#0E6B62;letter-spacing:.06em}
+.job{border:1px solid #E1E4DD;border-radius:6px;padding:3mm 3.5mm;margin-bottom:3mm;page-break-inside:avoid}
+.job .id{font-size:7.5pt;font-weight:700;color:#3A6E0F;letter-spacing:.06em}
 .job .story{font-size:9.8pt;margin:1mm 0 1.5mm}
-.job .story b{color:#0E6B62}
+.job .story b{color:#3A6E0F}
 .job table{margin:0}
 .job td{font-size:7.9pt;padding:1.2mm 2mm}
-.job td:first-child{width:22%;color:#5C6B68;font-weight:600}
-.role{font-size:12pt;font-weight:700;margin:4mm 0 2mm;color:#15201E}
-.role span{font-size:8pt;font-weight:600;color:#5C6B68;margin-left:2mm}
+.job td:first-child{width:22%;color:#62685F;font-weight:600}
+.role{font-size:12pt;font-weight:700;margin:4mm 0 2mm;color:#141714}
+.role span{font-size:8pt;font-weight:600;color:#62685F;margin-left:2mm}
 </style>
 </head>
 <body>

@@ -66,7 +66,7 @@ On top of the tokens we built 25 components with 96 variants, including Hover st
 
 **8. UI design (S).** These are six of our eleven main screens. Each one exists in English, Russian and Kazakh, and together
 with 13 state screens that makes 46 mobile frames. The language is picked once, with the EN, RU and KZ buttons on Welcome,
-and onboarding takes two steps. The style is calm and warm: teal for focus, amber for small wins, paper background instead of pure white, and large touch targets.
+and onboarding takes two steps. The style is fresh and light: lime for focus and progress, amber for small wins, white cards on a light grey background, and large touch targets.
 
 **9. States and desktop (S).** A real app is more than the happy path, so we designed the states too: the grace day sheet,
 form and email errors, the three-habit limit, empty screens, an expired invite, notifications and offline.
