@@ -9,6 +9,7 @@ body {
   color: var(--color-text-primary);
   -webkit-font-smoothing: antialiased;
 }
+[hidden] { display: none !important; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; background: none; border: 0; }
 button:disabled, [aria-disabled="true"] { cursor: not-allowed; }

@@ -9,7 +9,7 @@ w.eval(fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8'));
 const S = w.HF_STRINGS; const fails = [];
 const keys = (o, p='') => Object.entries(o).flatMap(([k,v]) => (v && typeof v==='object' && !Array.isArray(v)) ? keys(v, p+k+'.') : [p+k]);
 const en = keys(S.en).sort();
-for (const l of ['ru','kz']) { const k = keys(S[l]).sort(); const miss = en.filter(x=>!k.includes(x)), extra=k.filter(x=>!en.includes(x)); if (miss.length||extra.length) fails.push(`${l} keys miss=${miss} extra=${extra}`); }
+for (const l of ['ru','kz']) { const k = keys(S[l]).sort(); const miss = en.filter(x=>!k.includes(x)), extra=k.filter(x=>!en.includes(x) && !['months','monthsShort'].includes(x)); if (miss.length||extra.length) fails.push(`${l} keys miss=${miss} extra=${extra}`); }
 w.eval(fs.readFileSync(path.join(dir, 'app.js'), 'utf8'));
 const HF = w.HabitFlow; const st = () => HF.state();
 const $ = s => d.querySelector(s), $$ = s => [...d.querySelectorAll(s)];

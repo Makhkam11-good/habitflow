@@ -192,7 +192,7 @@
   screens.today = () => {
     const l = L(), hs = habits(), n = doneCount(), total = hs.length, all = total > 0 && n === total;
     const hr = new Date().getHours(), g = hr < 12 ? "morning" : hr < 18 ? "afternoon" : "evening";
-    const date = new Intl.DateTimeFormat(l.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date());
+    const today = new Date(), date = l.months ? `${l.wk[(today.getDay() + 6) % 7]}, ${today.getDate()} ${l.months[today.getMonth()]}` : new Intl.DateTimeFormat(l.locale, { weekday: "short", day: "numeric", month: "short" }).format(today);
     return `<main class="screen screen--tabs">
       <header class="today-head">
         <div><p class="greeting">${l.greet[g]}, ${l.name}</p><h1 class="h1">${l.today}</h1><p class="date">${date}</p></div>
@@ -220,7 +220,7 @@
     if (!h) return screens.today();
     const d = isDone(h.id), streak = h.streak + (d ? 1 : 0), pct = Math.round((Math.min(streak, 66) / 66) * 100);
     const now = new Date(), view = new Date(now.getFullYear(), now.getMonth() + st.monthOffset, 1);
-    const title = new Intl.DateTimeFormat(l.locale, { month: "long", year: "numeric" }).format(view);
+    const title = l.months ? `${view.getFullYear()} ж. ${l.months[view.getMonth()]}` : new Intl.DateTimeFormat(l.locale, { month: "long", year: "numeric" }).format(view);
     const days = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
     const lead = (view.getDay() + 6) % 7;            // Monday first
     const today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -280,7 +280,7 @@
       const now = new Date();
       bars = [64, 71, 75, 80, 83, 78].map((v, i) => {
         const m = new Date(now.getFullYear(), now.getMonth() - 5 + i, 1);
-        const name = new Intl.DateTimeFormat(l.locale, { month: "short" }).format(m).replace(".", "");
+        const name = l.monthsShort ? l.monthsShort[m.getMonth()] : new Intl.DateTimeFormat(l.locale, { month: "short" }).format(m).replace(".", "");
         return { v: v / 100, label: name, sr: `${name}: ${v}%`, cls: i === 5 ? "is-today" : "" };
       });
     }
